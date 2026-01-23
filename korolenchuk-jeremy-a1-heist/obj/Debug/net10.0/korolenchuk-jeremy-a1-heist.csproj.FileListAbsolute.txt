@@ -1,0 +1,15 @@
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\bin\Debug\net10.0\korolenchuk-jeremy-a1-heist.exe
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\bin\Debug\net10.0\korolenchuk-jeremy-a1-heist.deps.json
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\bin\Debug\net10.0\korolenchuk-jeremy-a1-heist.runtimeconfig.json
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\bin\Debug\net10.0\korolenchuk-jeremy-a1-heist.dll
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\bin\Debug\net10.0\korolenchuk-jeremy-a1-heist.pdb
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.AssemblyInfoInputs.cache
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.AssemblyInfo.cs
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.csproj.CoreCompileInputs.cache
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.sourcelink.json
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.dll
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\refint\korolenchuk-jeremy-a1-heist.dll
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.pdb
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\korolenchuk-jeremy-a1-heist.genruntimeconfig.cache
+C:\Users\jkoro\source\repos\korolenchuk-jeremy-a1-project\korolenchuk-jeremy-a1-heist\obj\Debug\net10.0\ref\korolenchuk-jeremy-a1-heist.dll
